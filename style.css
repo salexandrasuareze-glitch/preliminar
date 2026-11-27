@@ -1,0 +1,149 @@
+/* GRUPO VULPIS - estilos para tu index.html original */
+:root {
+  --azul: #182230;
+  --naranja: #b94708;
+  --crema: #fff3e9;
+  --gris: #526070;
+}
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, sans-serif; }
+header { position: sticky; top: 0; z-index: 10; background: white; box-shadow: 0 3px 18px #18223018; }
+header table { max-width: 1400px; margin: auto; }
+header h1 { color: var(--azul); font-size: 23px; margin: 0; }
+header nav { color: #d6d9dd; line-height: 2.5; }
+header nav a { color: var(--azul); text-decoration: none; font-size: 14px; font-weight: bold; padding: 6px; border-radius: 6px; }
+header nav a:hover { color: var(--naranja); background: var(--crema); }
+header nav a[href="#contacto"] { background: var(--naranja); color: white; }
+section { scroll-margin-top: 120px; }
+/* Portada */
+#inicio { background: linear-gradient(120deg, #182230, #34475b); color: white; padding: 54px 5%; }
+#inicio table, #nosotros table, #contacto table { max-width: 1250px; margin: auto; }
+#inicio h2 { font-size: clamp(30px, 4vw, 54px); line-height: 1.12; margin: 0 0 24px; }
+#inicio p { line-height: 1.75; color: #e3e9ef; font-size: 17px; }
+#inicio img, #nosotros img { max-width: 100%; height: auto; border-radius: 20px; box-shadow: 0 14px 30px #0002; }
+#inicio a, #contacto button, #contacto a[href*="wa.me"] { display: inline-block; background: var(--naranja); color: white; text-decoration: none; border: 0; border-radius: 9px; padding: 14px 22px; font: bold 15px Arial, sans-serif; cursor: pointer; transition: background .2s, transform .2s; }
+#inicio a:hover, #contacto button:hover, #contacto a[href*="wa.me"]:hover { background: #963800; transform: translateY(-2px); }
+/* Secciones: proyectos y aliados conservan su estructura e imágenes */
+#nosotros, #proceso, #servicios, #testimonios, #contacto { padding: 52px 5%; color: var(--azul); }
+#nosotros, #servicios, #contacto { background: #f5f7fa; }
+#proceso, #testimonios { background: var(--crema); }
+:is(#nosotros,#proceso,#servicios,#testimonios,#contacto) h2 { font-size: 32px; margin: 0 0 22px; }
+:is(#nosotros,#proceso,#servicios,#testimonios,#contacto) p { line-height: 1.7; }
+#nosotros h3 { color: var(--naranja); border-left: 4px solid var(--naranja); padding-left: 12px; }
+#proceso table, #servicios table, #testimonios table { border: 0; border-collapse: separate; border-spacing: 14px; max-width: 1250px; margin: auto; table-layout: fixed; }
+#proceso th { background: var(--azul); color: white; border: 0; border-radius: 12px 12px 0 0; padding: 22px 12px; }
+#proceso td, #servicios td, #testimonios td { background: white; border: 0; padding: 24px; border-radius: 12px; box-shadow: 0 6px 20px #18223010; line-height: 1.7; transition: transform .2s; }
+#servicios td:hover, #testimonios td:hover { transform: translateY(-4px); }
+#servicios h3, #testimonios h3 { color: var(--naranja); }
+#testimonios td { border-left: 4px solid var(--naranja); }
+#contacto table { border-collapse: separate; border-spacing: 18px; }
+#contacto td { background: white; border-radius: 16px; padding: 28px; box-shadow: 0 6px 24px #18223012; }
+#contacto input, #contacto select, #contacto textarea { box-sizing: border-box; width: 100%; padding: 12px; border: 1px solid #cbd2da; border-radius: 8px; font: inherit; background: #fafbfc; }
+#contacto textarea { resize: vertical; }
+#contacto label { font-weight: bold; }
+#contacto form p { margin-bottom: 7px; }
+#contacto a { color: var(--naranja); overflow-wrap: anywhere; }
+#contacto a[href*="wa.me"] { background: #167344; color: white; }
+#contacto a[href*="wa.me"]:hover { background: #105632; }
+footer { background: var(--azul); color: white; padding: 20px; }
+footer a { color: #ffb47c; }
+:focus-visible { outline: 3px solid #e58237; outline-offset: 3px; }
+@media (max-width: 850px) {
+  header { position: static; }
+  header table, header tbody, header tr, header td { display: block; width: 100%; box-sizing: border-box; text-align: center; }
+  header td { padding: 4px 10px; }
+  section { scroll-margin-top: 0; }
+  :is(#inicio,#nosotros,#servicios,#testimonios,#contacto) table,
+  :is(#inicio,#nosotros,#servicios,#testimonios,#contacto) tbody,
+  :is(#inicio,#nosotros,#servicios,#testimonios,#contacto) tr,
+  :is(#inicio,#nosotros,#servicios,#testimonios,#contacto) td { display: block; width: 100%; box-sizing: border-box; }
+  #servicios td, #testimonios td, #contacto td { margin-bottom: 16px; }
+  #proceso { overflow-x: auto; }
+  #proceso table { min-width: 680px; }
+  /* Permite consultar las tablas originales sin cambiar sus imágenes. */
+  #proyectos, #aliados { overflow-x: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+/* NUEVOS COLORES - GRUPO VULPIS */
+
+/* Nombre de la empresa */
+header h1 {
+    color: #C45112;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+/* Encabezado */
+header {
+    background: #f7f3f2;
+    border-bottom: 4px solid #c75d24;
+}
+
+/* Quiénes somos */
+#nosotros {
+    background: linear-gradient(135deg, #FFF3E9, #FFE4CE);
+    color: #2f4c74;
+}
+
+/* Nuestros proyectos */
+#proyectos {
+    background: #d4bfab;
+    padding: 50px 5%;
+}
+
+/* Cómo trabajamos */
+#proceso {
+    background: #FFF3E3;
+}
+
+/* Nuestros servicios */
+#servicios {
+    background: #031322;
+    color: white;
+}
+
+#servicios td {
+    background: rgb(255, 252, 252);
+    color: #0c2750;
+    border-radius: 15px;
+}
+
+/* Aliados clave */
+#aliados {
+    background: #E8DED2;
+    padding: 50px 5%;
+}
+
+#aliados td {
+    background: rgb(226, 217, 217);
+}
+
+/* Testimonios */
+#testimonios {
+    background: #e0d1c5;
+}
+
+/* Contáctanos */
+#contacto {
+    background: linear-gradient(135deg, #031a31, #07213b);
+    color: rgb(197, 175, 175);
+}
+
+#contacto a {
+    color: #FFBD91;
+}
+
+#contacto form {
+    background: rgb(233, 228, 227);
+    color: #d18153;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+/* Eliminar líneas divisorias antiguas */
+hr {
+    display: none;
+}
